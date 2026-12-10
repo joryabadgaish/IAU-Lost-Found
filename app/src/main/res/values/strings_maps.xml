@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Package C: map / search / threads strings (separate file to avoid merge conflicts). -->
+<resources>
+    <string name="cp_search_hint">Search a building or address</string>
+    <string name="cp_search">Search</string>
+    <string name="cp_map_normal">Normal</string>
+    <string name="cp_map_satellite">Satellite</string>
+    <string name="cp_zoom_in">+</string>
+    <string name="cp_zoom_out">−</string>
+    <string name="cp_reset">Reset map</string>
+    <string name="cp_my_location">My location</string>
+
+    <string name="cp_campus_title">IAU Campus</string>
+    <string name="cp_campus_snippet">Map centre (coordinates from the lecture)</string>
+    <string name="cp_marker_test_suffix">(test)</string>
+    <string name="cp_marker_snippet_test">%1$s · Example data, not official</string>
+    <string name="cp_marker_snippet_verified">%1$s · Verified collection point</string>
+    <string name="cp_search_marker_snippet">Search result</string>
+    <string name="cp_tapped_title">Selected location</string>
+    <string name="cp_circle_note">Circle is illustrative only, not an official campus boundary.</string>
+
+    <string name="cp_info_title_default">Select a place</string>
+    <string name="cp_info_detail_default">Tap a marker, a card in the list, or any spot on the map.</string>
+    <string name="cp_looking_up_address">Looking up address…</string>
+    <string name="cp_address_result">%1$s\n%2$s</string>
+    <string name="cp_address_none">No address found for this spot.\n%1$s</string>
+    <string name="cp_address_error">Could not look up the address (check your internet connection).\n%1$s</string>
+    <string name="cp_directions_none">Select a place first to get directions.</string>
+
+    <string name="cp_search_empty">Type a building or address to search.</string>
+    <string name="cp_search_no_results">No results for “%1$s”.</string>
+    <string name="cp_search_error">Search failed. Check your internet connection and try again.</string>
+    <string name="cp_search_found">Found: %1$s</string>
+    <string name="cp_map_not_ready">The map is not ready yet. Please try again in a moment.</string>
+    <string name="cp_key_missing">Map key missing: add MAPS_API_KEY to local.properties and rebuild. Search and the list still work.</string>
+</resources>

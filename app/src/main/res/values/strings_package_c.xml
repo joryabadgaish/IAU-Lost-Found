@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Package C strings. Kept in their own file so strings.xml is not edited (no git conflicts). -->
+<resources>
+    <!-- My Reports -->
+    <string name="mr_title">My Reports</string>
+    <string name="mr_empty">You have not created any reports on this device yet.</string>
+    <string name="mr_type_lost">Lost report</string>
+    <string name="mr_type_found">Found report</string>
+    <string name="mr_date_fmt">%1$s • %2$s</string>
+    <string name="mr_location_fmt">%1$s - %2$s</string>
+    <string name="mr_edit">Edit</string>
+    <string name="mr_delete">Delete</string>
+    <string name="mr_mark_returned">Returned</string>
+    <string name="mr_edit_title">Edit report</string>
+    <string name="mr_save">Save</string>
+    <string name="mr_delete_title">Delete report?</string>
+    <string name="mr_delete_message">“%1$s” will be permanently removed from this device.</string>
+    <string name="mr_deleted">Report deleted</string>
+    <string name="mr_delete_failed">Could not delete the report.</string>
+    <string name="mr_saved">Report updated</string>
+    <string name="mr_save_failed">Could not update the report. Please try again.</string>
+    <string name="mr_load_failed">Could not load your reports.</string>
+    <string name="mr_status_updated">Status updated: %1$s</string>
+    <string name="mr_status_failed">Could not update the status.</string>
+
+    <!-- Settings -->
+    <string name="set_title">Settings</string>
+    <string name="set_area_title">Campus area preference</string>
+    <string name="set_area_desc">Remembered on this device and restored when you reopen the app.</string>
+    <string name="set_area_hint">Preferred campus area</string>
+    <string name="set_save_pref">Save preference</string>
+    <string name="set_reset">Reset to default</string>
+    <string name="set_pick_area">Choose an area first</string>
+    <string name="set_pref_saved">Preference saved</string>
+    <string name="set_pref_reset">Preference reset to default</string>
+    <string name="set_note_title">Local note</string>
+    <string name="set_note_desc">Saved as a private text file on this device.</string>
+    <string name="set_note_hint">Note</string>
+    <string name="set_save_note">Save note to file</string>
+    <string name="set_load_note">Load note from file</string>
+    <string name="set_note_saved">Note saved</string>
+    <string name="set_note_loaded">Note loaded</string>
+    <string name="set_note_missing">No saved note yet.</string>
+    <string name="set_note_save_failed">Could not save the note.</string>
+    <string name="set_note_load_failed">Could not read the note.</string>
+
+    <!-- Collection Points -->
+    <string name="cp_title">Collection Points</string>
+    <string name="cp_example_note">Test data: markers labelled Example are NOT official collection points. Replace them with verified ones.</string>
+    <string name="cp_example_badge">Example</string>
+    <string name="cp_location_hint">Show your location to see how far each point is.</string>
+    <string name="cp_locate">Show my location</string>
+    <string name="cp_your_location">Your location: %1$s</string>
+    <string name="cp_your_location_address">Your location: %1$s\n%2$s</string>
+    <string name="cp_location_unavailable">Location unavailable. Turn on location services and try again.</string>
+    <string name="cp_permission_denied">Location permission denied. Campus markers and search still work.</string>
+    <string name="cp_open_settings">Settings</string>
+    <string name="cp_open_map">Directions</string>
+    <string name="cp_no_map_app">No app available to show a map.</string>
+    <string name="cp_distance">About %1$s away</string>
+</resources>
